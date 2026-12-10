@@ -1,10 +1,10 @@
-# v5 Paper Trading: Monday 07 Dec 2026
+# v5 Paper Trading: Thursday 10 Dec 2026
 
-_Updated automatically 08 Dec 2026 03:00 UTC · version **v5 core** · started 12 Nov 2026_
+_Updated automatically 10 Dec 2026 04:15 UTC · version **v5 core** · started 12 Nov 2026_
 
-**Equity ₹101,207** (+1.21%) · Nifty since start +2.46% · open positions 6 · closed trades 2 · win rate 0% · max drawdown -2.6%
+**Equity ₹100,853** (+0.85%) · Nifty since start +2.50% · open positions 6 · closed trades 2 · win rate 0% · max drawdown -2.6%
 
-Market breadth 65% → trend strategies **OFF**
+Market breadth 67% → trend strategies **OFF**
 
 ![equity](equity.png)
 
@@ -17,12 +17,12 @@ _None._
 
 | Stock | Strategy | Filled | Qty | Fill | Last | Stop | Return % | P&L ₹ | Days left | Exit watch |
 |---|---|---|---|---|---|---|---|---|---|---|
-| BHEL | EMA 10/30 crossover | 13 Nov | 38 | 427.80 | 433.95 | 391.44 | 1.44 | 213.00 | 44 | EMA10 434.74 vs EMA30 427.63 |
-| DLF | 20-day breakout | 13 Nov | 21 | 767.00 | 799.00 | 709.97 | 4.17 | 652.00 | 45 | sells on a close below 761.00 (10-day low) |
-| OBEROIRLTY | 20-day breakout | 13 Nov | 9 | 1,821.80 | 1,934.00 | 1,667.27 | 6.16 | 989.00 | 45 | sells on a close below 1782.70 (10-day low) |
-| LODHA | 20-day breakout | 13 Nov | 11 | 1,224.10 | 1,200.20 | 1,089.64 | -1.95 | -280.00 | 44 | sells on a close below 1178.00 (10-day low) |
-| LAURUSLABS | 20-day breakout | 27 Nov | 6 | 2,508.00 | 2,752.00 | 2,266.11 | 9.73 | 1,445.00 | 53 | sells on a close below 2287.10 (10-day low) |
-| MCX | 20-day breakout | 27 Nov | 3 | 3,870.00 | 4,072.00 | 3,442.94 | 5.22 | 591.00 | 53 | sells on a close below 3455.00 (10-day low) |
+| BHEL | EMA 10/30 crossover | 13 Nov | 38 | 427.80 | 437.15 | 391.44 | 2.19 | 335.00 | 41 | EMA10 434.54 vs EMA30 428.83 |
+| DLF | 20-day breakout | 13 Nov | 21 | 767.00 | 789.25 | 709.97 | 2.90 | 447.00 | 41 | sells on a close below 770.30 (10-day low) |
+| OBEROIRLTY | 20-day breakout | 13 Nov | 9 | 1,821.80 | 1,891.60 | 1,667.27 | 3.83 | 608.00 | 42 | sells on a close below 1856.50 (10-day low) |
+| LODHA | 20-day breakout | 13 Nov | 11 | 1,224.10 | 1,194.00 | 1,089.64 | -2.46 | -348.00 | 42 | sells on a close below 1185.00 (10-day low) |
+| LAURUSLABS | 20-day breakout | 27 Nov | 6 | 2,508.00 | 2,752.30 | 2,266.11 | 9.74 | 1,447.00 | 51 | sells on a close below 2431.00 (10-day low) |
+| MCX | 20-day breakout | 27 Nov | 3 | 3,870.00 | 4,131.00 | 3,442.94 | 6.74 | 768.00 | 50 | sells on a close below 3836.20 (10-day low) |
 
 ## Health check vs backtest
 
