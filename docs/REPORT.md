@@ -1,10 +1,10 @@
-# v5 Paper Trading: Tuesday 15 Dec 2026
+# v5 Paper Trading: Wednesday 16 Dec 2026
 
-_Updated automatically 15 Dec 2026 10:52 UTC · version **v5 core** · started 12 Nov 2026_
+_Updated automatically 16 Dec 2026 06:37 UTC · version **v5 core** · started 12 Nov 2026_
 
-**Equity ₹100,613** (+0.61%) · Nifty since start +2.38% · open positions 5 · closed trades 3 · win rate 0% · max drawdown -2.6%
+**Equity ₹100,179** (+0.18%) · Nifty since start +1.73% · open positions 5 · closed trades 3 · win rate 0% · max drawdown -2.6%
 
-Market breadth 62% → trend strategies **OFF**
+Market breadth 59% → trend strategies **OFF**
 
 ![equity](equity.png)
 
@@ -17,11 +17,11 @@ _None._
 
 | Stock | Strategy | Filled | Qty | Fill | Last | Stop | Return % | P&L ₹ | Days left | Exit watch |
 |---|---|---|---|---|---|---|---|---|---|---|
-| BHEL | EMA 10/30 crossover | 13 Nov | 38 | 427.80 | 433.80 | 391.44 | 1.40 | 208.00 | 38 | EMA10 432.69 vs EMA30 429.02 |
-| DLF | 20-day breakout | 13 Nov | 21 | 767.00 | 810.25 | 709.97 | 5.64 | 888.00 | 38 | sells on a close below 770.30 (10-day low) |
-| OBEROIRLTY | 20-day breakout | 13 Nov | 9 | 1,821.80 | 1,865.00 | 1,667.27 | 2.37 | 368.00 | 38 | sells on a close below 1855.60 (10-day low) |
-| LAURUSLABS | 20-day breakout | 27 Nov | 6 | 2,508.00 | 2,826.50 | 2,266.11 | 12.70 | 1,892.00 | 47 | sells on a close below 2505.00 (10-day low) |
-| MCX | 20-day breakout | 27 Nov | 3 | 3,870.00 | 3,963.00 | 3,442.94 | 2.40 | 264.00 | 47 | sells on a close below 3907.00 (10-day low) |
+| BHEL | EMA 10/30 crossover | 13 Nov | 38 | 427.80 | 442.25 | 391.44 | 3.38 | 529.00 | 37 | EMA10 434.43 vs EMA30 429.87 |
+| DLF | 20-day breakout | 13 Nov | 21 | 767.00 | 801.15 | 709.97 | 4.45 | 697.00 | 37 | sells on a close below 770.30 (10-day low) |
+| OBEROIRLTY | 20-day breakout | 13 Nov | 9 | 1,821.80 | 1,861.00 | 1,667.27 | 2.15 | 332.00 | 38 | sells on a close below 1854.20 (10-day low) |
+| LAURUSLABS | 20-day breakout | 27 Nov | 6 | 2,508.00 | 2,756.00 | 2,266.11 | 9.89 | 1,469.00 | 46 | sells on a close below 2523.10 (10-day low) |
+| MCX | 20-day breakout | 27 Nov | 3 | 3,870.00 | 3,928.00 | 3,442.94 | 1.50 | 159.00 | 46 | sells on a close below 3915.00 (10-day low) |
 
 ## Health check vs backtest
 
