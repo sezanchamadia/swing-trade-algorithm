@@ -1,10 +1,10 @@
-# v5 Paper Trading: Wednesday 16 Dec 2026
+# v5 Paper Trading: Thursday 17 Dec 2026
 
-_Updated automatically 16 Dec 2026 06:37 UTC · version **v5 core** · started 12 Nov 2026_
+_Updated automatically 17 Dec 2026 18:29 UTC · version **v5 core** · started 12 Nov 2026_
 
-**Equity ₹100,179** (+0.18%) · Nifty since start +1.73% · open positions 5 · closed trades 3 · win rate 0% · max drawdown -2.6%
+**Equity ₹101,031** (+1.03%) · Nifty since start +1.43% · open positions 4 · closed trades 4 · win rate 25% · max drawdown -2.6%
 
-Market breadth 59% → trend strategies **OFF**
+Market breadth 57% → trend strategies **OFF**
 
 ![equity](equity.png)
 
@@ -17,22 +17,22 @@ _None._
 
 | Stock | Strategy | Filled | Qty | Fill | Last | Stop | Return % | P&L ₹ | Days left | Exit watch |
 |---|---|---|---|---|---|---|---|---|---|---|
-| BHEL | EMA 10/30 crossover | 13 Nov | 38 | 427.80 | 442.25 | 391.44 | 3.38 | 529.00 | 37 | EMA10 434.43 vs EMA30 429.87 |
-| DLF | 20-day breakout | 13 Nov | 21 | 767.00 | 801.15 | 709.97 | 4.45 | 697.00 | 37 | sells on a close below 770.30 (10-day low) |
-| OBEROIRLTY | 20-day breakout | 13 Nov | 9 | 1,821.80 | 1,861.00 | 1,667.27 | 2.15 | 332.00 | 38 | sells on a close below 1854.20 (10-day low) |
-| LAURUSLABS | 20-day breakout | 27 Nov | 6 | 2,508.00 | 2,756.00 | 2,266.11 | 9.89 | 1,469.00 | 46 | sells on a close below 2523.10 (10-day low) |
-| MCX | 20-day breakout | 27 Nov | 3 | 3,870.00 | 3,928.00 | 3,442.94 | 1.50 | 159.00 | 46 | sells on a close below 3915.00 (10-day low) |
+| BHEL | EMA 10/30 crossover | 13 Nov | 38 | 427.80 | 455.70 | 391.44 | 6.52 | 1,040.00 | 36 | EMA10 439.01 vs EMA30 431.83 |
+| DLF | 20-day breakout | 13 Nov | 21 | 767.00 | 807.05 | 709.97 | 5.22 | 821.00 | 36 | sells on a close below 770.30 (10-day low) |
+| LAURUSLABS | 20-day breakout | 27 Nov | 6 | 2,508.00 | 2,745.00 | 2,266.11 | 9.45 | 1,403.00 | 45 | sells on a close below 2523.10 (10-day low) |
+| MCX | 20-day breakout | 27 Nov | 3 | 3,870.00 | 4,053.00 | 3,442.94 | 4.73 | 534.00 | 45 | sells on a close below 3915.00 (10-day low) |
 
 ## Health check vs backtest
 
 | Strategy | Closed trades | Win % | Expected win % | Avg R | P&L ₹ | Health |
 |---|---|---|---|---|---|---|
-| 20-day breakout | 3 | 0.00 | 35–46 | -0.72 | -3,102.00 | too early (3/20 trades) |
+| 20-day breakout | 4 | 25.00 | 35–46 | -0.49 | -2,841.00 | too early (4/20 trades) |
 
 ## Recent closed trades
 
 | Stock | Strategy | Filled | Exited | Exit type | Return % | R | P&L ₹ |
 |---|---|---|---|---|---|---|---|
+| OBEROIRLTY | 20-day breakout | 13 Nov 26 | 16 Dec 26 | Exit rule | 1.59 | 0.19 | 261.00 |
 | LODHA | 20-day breakout | 13 Nov 26 | 10 Dec 26 | Exit rule | -4.35 | -0.40 | -586.00 |
 | PAYTM | 20-day breakout | 13 Nov 26 | 19 Nov 26 | Stop | -10.60 | -1.02 | -1,425.00 |
 | SAIL | 20-day breakout | 13 Nov 26 | 18 Nov 26 | Exit rule | -7.44 | -0.73 | -1,091.00 |
@@ -45,10 +45,6 @@ _None._
 **DLF**
 
 ![DLF](charts/DLF.png)
-
-**OBEROIRLTY**
-
-![OBEROIRLTY](charts/OBEROIRLTY.png)
 
 **LAURUSLABS**
 
