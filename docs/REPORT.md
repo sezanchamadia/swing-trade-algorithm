@@ -1,10 +1,10 @@
-# v5 Paper Trading: Thursday 17 Dec 2026
+# v5 Paper Trading: Friday 18 Dec 2026
 
-_Updated automatically 17 Dec 2026 18:29 UTC · version **v5 core** · started 12 Nov 2026_
+_Updated automatically 18 Dec 2026 18:10 UTC · version **v5 core** · started 12 Nov 2026_
 
-**Equity ₹101,031** (+1.03%) · Nifty since start +1.43% · open positions 4 · closed trades 4 · win rate 25% · max drawdown -2.6%
+**Equity ₹100,811** (+0.81%) · Nifty since start +1.70% · open positions 4 · closed trades 4 · win rate 25% · max drawdown -2.6%
 
-Market breadth 57% → trend strategies **OFF**
+Market breadth 61% → trend strategies **OFF**
 
 ![equity](equity.png)
 
@@ -17,10 +17,10 @@ _None._
 
 | Stock | Strategy | Filled | Qty | Fill | Last | Stop | Return % | P&L ₹ | Days left | Exit watch |
 |---|---|---|---|---|---|---|---|---|---|---|
-| BHEL | EMA 10/30 crossover | 13 Nov | 38 | 427.80 | 455.70 | 391.44 | 6.52 | 1,040.00 | 36 | EMA10 439.01 vs EMA30 431.83 |
-| DLF | 20-day breakout | 13 Nov | 21 | 767.00 | 807.05 | 709.97 | 5.22 | 821.00 | 36 | sells on a close below 770.30 (10-day low) |
-| LAURUSLABS | 20-day breakout | 27 Nov | 6 | 2,508.00 | 2,745.00 | 2,266.11 | 9.45 | 1,403.00 | 45 | sells on a close below 2523.10 (10-day low) |
-| MCX | 20-day breakout | 27 Nov | 3 | 3,870.00 | 4,053.00 | 3,442.94 | 4.73 | 534.00 | 45 | sells on a close below 3915.00 (10-day low) |
+| BHEL | EMA 10/30 crossover | 13 Nov | 38 | 427.80 | 454.75 | 391.44 | 6.30 | 1,004.00 | 35 | EMA10 441.87 vs EMA30 433.31 |
+| DLF | 20-day breakout | 13 Nov | 21 | 767.00 | 793.00 | 709.97 | 3.39 | 526.00 | 35 | sells on a close below 778.10 (10-day low) |
+| LAURUSLABS | 20-day breakout | 27 Nov | 6 | 2,508.00 | 2,719.70 | 2,266.11 | 8.44 | 1,251.00 | 44 | sells on a close below 2583.00 (10-day low) |
+| MCX | 20-day breakout | 27 Nov | 3 | 3,870.00 | 4,140.50 | 3,442.94 | 6.99 | 797.00 | 44 | sells on a close below 3915.00 (10-day low) |
 
 ## Health check vs backtest
 
